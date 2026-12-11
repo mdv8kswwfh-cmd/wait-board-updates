@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.4.4",
-  "apkUrl": "https://github.com/mdv8kswwfh-cmd/wait-board-updates/releases/download/v1.4.4/TheWaitBoard-1.4.4.apk",
-  "sha256": "68aaa86d760b48b555fa400fcae2c23c05ef48dfbc53a28f2c773884841b7981",
-  "notes": "Faster switching, clearer Try again and Check now buttons, new PIN change, safer kiosk removal, tidier footer and hours."
+  "versionCode": 11,
+  "versionName": "1.4.5",
+  "apkUrl": "https://github.com/mdv8kswwfh-cmd/wait-board-updates/releases/download/V1.4.5/TheWaitBoard-1.4.5.apk",
+  "sha256": "1ebd983c2044b061abe84728d590c611ef74744e06a71085eee047ce0149b292",
+  "notes": "Smoother, faster park switching and a new settings cog."
 }
