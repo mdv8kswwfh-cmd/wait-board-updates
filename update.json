@@ -1,0 +1,7 @@
+{
+  "versionCode": 10,
+  "versionName": "1.4.4",
+  "apkUrl": "https://github.com/mdv8kswwfh-cmd/wait-board-updates/releases/download/v1.4.4/TheWaitBoard-1.4.4.apk",
+  "sha256": "68aaa86d760b48b555fa400fcae2c23c05ef48dfbc53a28f2c773884841b7981",
+  "notes": "Faster switching, clearer Try again and Check now buttons, new PIN change, safer kiosk removal, tidier footer and hours."
+}
