@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.4.6",
-  "apkUrl": "https://github.com/mdv8kswwfh-cmd/wait-board-updates/releases/download/v1.4.6/TheWaitBoard-1.4.6.apk",
-  "sha256": "397b625075de3b73e3594c55bdd7039029e3ebdb2d1546c05daddb1f80dd06d9",
-  "notes": "Cleaner photo slideshow (no filenames), 5-minute idle timer, and preview now returns to Settings."
+  "versionCode": 13,
+  "versionName": "1.5.0",
+  "apkUrl": "https://github.com/mdv8kswwfh-cmd/wait-board-updates/releases/download/v1.5.0/TheWaitBoard-1.5.0.apk",
+  "sha256": "5281d16a5b0df69cb95986bba7788f9ac9e8658b839b1c3b18d1a81b473e1706",
+  "notes": "English, French and Spanish; welcome wizard; night mode; large text; shortest-wait badges and favourite alerts; photo captions and better iPhone photos."
 }
