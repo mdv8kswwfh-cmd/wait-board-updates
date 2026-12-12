@@ -2,6 +2,6 @@
   "versionCode": 13,
   "versionName": "1.5.0",
   "apkUrl": "https://github.com/mdv8kswwfh-cmd/wait-board-updates/releases/download/v1.5.0/TheWaitBoard-1.5.0.apk",
-  "sha256": "5281d16a5b0df69cb95986bba7788f9ac9e8658b839b1c3b18d1a81b473e1706",
-  "notes": "English, French and Spanish; welcome wizard; night mode; large text; shortest-wait badges and favourite alerts; photo captions and better iPhone photos."
+  "sha256": "9d1ed9e99f93c914ac48713e18725e606198ae6b59df3a65b988181506853b4e",
+  "notes": "English, French and Spanish; welcome wizard for new owners; slideshow dims gently at night (22:00-07:00, adjustable); photo captions and better iPhone photos."
 }
