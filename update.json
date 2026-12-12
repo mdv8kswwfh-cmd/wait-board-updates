@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.5.1",
-  "apkUrl": "https://github.com/mdv8kswwfh-cmd/wait-board-updates/releases/download/v1.5.1/TheWaitBoard-1.5.1.apk",
-  "sha256": "94dec3378b751a45e7c3087d7dc1ec4eed80bb048aacb25756ddb1aad21ac491",
-  "notes": "English, French and Spanish; welcome wizard for new owners (no flash between steps); slideshow dims gently at night (22:00-07:00, adjustable); photo captions and better iPhone photos."
+  "versionCode": 15,
+  "versionName": "1.5.2",
+  "apkUrl": "https://github.com/mdv8kswwfh-cmd/wait-board-updates/releases/download/v1.5.2/TheWaitBoard-1.5.2.apk",
+  "sha256": "952cbc90ed7fdeddbdc12080ade68c271fd83398bb5c44c505ac1c155f96906e",
+  "notes": "Five colour themes to choose from in Settings > Display > Theme: Midnight Magic (the original), Enchanted Rose, Emerald Castle, Pure Minimal (light) and Obsidian. Changes live, remembered, in English, French and Spanish."
 }
