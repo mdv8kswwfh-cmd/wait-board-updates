@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.5.0",
-  "apkUrl": "https://github.com/mdv8kswwfh-cmd/wait-board-updates/releases/download/v1.5.0/TheWaitBoard-1.5.0.apk",
-  "sha256": "9d1ed9e99f93c914ac48713e18725e606198ae6b59df3a65b988181506853b4e",
-  "notes": "English, French and Spanish; welcome wizard for new owners; slideshow dims gently at night (22:00-07:00, adjustable); photo captions and better iPhone photos."
+  "versionCode": 14,
+  "versionName": "1.5.1",
+  "apkUrl": "https://github.com/mdv8kswwfh-cmd/wait-board-updates/releases/download/v1.5.1/TheWaitBoard-1.5.1.apk",
+  "sha256": "94dec3378b751a45e7c3087d7dc1ec4eed80bb048aacb25756ddb1aad21ac491",
+  "notes": "English, French and Spanish; welcome wizard for new owners (no flash between steps); slideshow dims gently at night (22:00-07:00, adjustable); photo captions and better iPhone photos."
 }
