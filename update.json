@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.5.2",
-  "apkUrl": "https://github.com/mdv8kswwfh-cmd/wait-board-updates/releases/download/v1.5.2/TheWaitBoard-1.5.2.apk",
-  "sha256": "952cbc90ed7fdeddbdc12080ade68c271fd83398bb5c44c505ac1c155f96906e",
-  "notes": "Five colour themes to choose from in Settings > Display > Theme: Midnight Magic (the original), Enchanted Rose, Emerald Castle, Pure Minimal (light) and Obsidian. Changes live, remembered, in English, French and Spanish."
+  "versionCode": 16,
+  "versionName": "1.5.3",
+  "apkUrl": "https://github.com/mdv8kswwfh-cmd/wait-board-updates/releases/download/v1.5.3/TheWaitBoard-1.5.3.apk",
+  "sha256": "8a8c1062620149b1dcfb04515334dffba928ffc70d6c7a4dad4156c4fab0f020",
+  "notes": "Automatic overnight Android system and security updates (02:00-05:00) when the board is the tablet's device owner. Backup data credit now reads \"Powered by Queue-Times.com\"."
 }
