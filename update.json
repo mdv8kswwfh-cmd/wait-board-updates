@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.5.3",
-  "apkUrl": "https://github.com/mdv8kswwfh-cmd/wait-board-updates/releases/download/v1.5.3/TheWaitBoard-1.5.3.apk",
-  "sha256": "8a8c1062620149b1dcfb04515334dffba928ffc70d6c7a4dad4156c4fab0f020",
-  "notes": "Automatic overnight Android system and security updates (02:00-05:00) when the board is the tablet's device owner. Backup data credit now reads \"Powered by Queue-Times.com\"."
+  "versionCode": 18,
+  "versionName": "1.5.5",
+  "apkUrl": "https://github.com/mdv8kswwfh-cmd/wait-board-updates/releases/download/v1.5.5/TheWaitBoard-1.5.5.apk",
+  "sha256": "23202f29822b6cc9ca06472a0d5532c32525b6edbff876243567b92c2ce2144e",
+  "notes": "Added a sixth colour theme: Golden Sunset (warm twilight amber, terracotta and sun-gold palette with full English, French and Spanish translations) in Settings > Display and the welcome wizard. Includes all v1.5.4 improvements (1,000-photo limit with paginated thumbnails and subtle touch-only UI sounds)."
 }
