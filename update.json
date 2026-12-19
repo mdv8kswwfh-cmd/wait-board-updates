@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.5.5",
-  "apkUrl": "https://github.com/mdv8kswwfh-cmd/wait-board-updates/releases/download/v1.5.5/TheWaitBoard-1.5.5.apk",
-  "sha256": "23202f29822b6cc9ca06472a0d5532c32525b6edbff876243567b92c2ce2144e",
-  "notes": "Added a sixth colour theme: Golden Sunset (warm twilight amber, terracotta and sun-gold palette with full English, French and Spanish translations) in Settings > Display and the welcome wizard. Includes all v1.5.4 improvements (1,000-photo limit with paginated thumbnails and subtle touch-only UI sounds)."
+  "versionCode": 19,
+  "versionName": "1.5.6",
+  "apkUrl": "https://github.com/mdv8kswwfh-cmd/wait-board-updates/releases/download/v1.5.6/TheWaitBoard-1.5.6.apk",
+  "sha256": "da89eabdf14ad004194f4ad8271a1f280028f2bc559d317d980f5fa96f1062ff",
+  "notes": "Fixed photo QR code upload reliability: improved Wi-Fi LAN IPv4 detection (never falls back to an unusable 127.0.0.1 QR code), added automatic port fallback (8787–8795), fixed IPv4-mapped IPv6 and IPv6 ULA/link-local client checks, held a high-perf Wi-Fi lock during uploads, stopped Settings from auto-closing while the photo page is open, and rendered pure-black QR codes with a 4-module quiet zone."
 }
