@@ -1,0 +1,75 @@
+The Wait Board — Proprietary Licence
+All Rights Reserved
+
+Copyright © 2026 William Snow. All rights reserved.
+
+This licence covers The Wait Board Android app (the APK files), the update
+file (update.json) and any other release files published in the
+"wait-board-updates" repository (together, "the Software").
+
+1. WHAT YOU MAY DO
+   You may install and use the Software for your own personal,
+   non-commercial use, on a Wait Board tablet that was supplied to you by
+   William Snow (or by his business, once he trades through one). The
+   tablet's built-in updater may download and install new versions of the
+   Software from this repository onto that tablet. That is the only
+   permission this licence gives you.
+
+2. WHAT YOU MAY NOT DO
+   Unless William Snow gives you written permission first, you may not:
+   a. copy the Software, except for the automatic update of your own
+      tablet and a normal backup of your own files;
+   b. share, upload, publish, rent, lend or otherwise redistribute the
+      Software to anyone else;
+   c. sell, resell or use the Software commercially;
+   d. modify the Software, or make anything based on it (a "derivative
+      work");
+   e. install it on a device that was not supplied to you as a Wait
+      Board, or bypass the way it is locked to that device;
+   f. decompile, disassemble, reverse engineer or try to extract the source
+      code of the Software, except to the extent that the law of England
+      and Wales gives you the right to do this despite this restriction;
+   g. remove or change any copyright, licence or attribution notice.
+
+3. OWNERSHIP
+   William Snow owns the Software and everything in it, apart from the
+   third-party components listed in the NOTICE file. Those components stay
+   under their own open-source licences, which are not changed by this
+   licence. Nothing here sells or transfers any ownership to you.
+
+4. INDEPENDENT PRODUCT — NO DISNEY AFFILIATION
+   The Wait Board is an independent product. It is not affiliated with,
+   endorsed by, or sponsored by The Walt Disney Company or any of its
+   parks or resorts. Park and ride names are used only to identify the
+   parks and rides whose wait times are shown. All trade marks belong to
+   their respective owners.
+
+5. THIRD-PARTY WAIT-TIME DATA
+   Wait times shown by the Software are estimates supplied by
+   ThemeParks.wiki and, as a backup, Queue-Times.com. They come from
+   third parties, may be late or wrong, and are not guaranteed. The data
+   itself is not covered by this licence.
+
+6. NO WARRANTY BEYOND THE LAW
+   Subject to the paragraph below, the Software is provided "as is".
+   Nothing in this licence limits or excludes your legal rights as a
+   consumer, including your rights under the Consumer Rights Act 2015, or
+   any liability that cannot lawfully be limited or excluded (such as
+   liability for death or personal injury caused by negligence, or for
+   fraud).
+
+7. ENDING THE LICENCE
+   This licence ends automatically if you break it. If it ends you must
+   stop using the Software and delete any copies you hold other than the
+   copy installed on the tablet that was supplied to you, which you may
+   keep using only if you are not in breach of this licence.
+
+8. GOVERNING LAW
+   This licence is governed by the law of England and Wales. If you are a
+   consumer living elsewhere in the UK, you may also rely on the
+   mandatory consumer protection laws of the part of the UK where you
+   live. The courts of England and Wales have non-exclusive jurisdiction.
+
+9. CONTACT
+   To ask for permission to do anything this licence does not allow,
+   contact: support@thewaitboard.co.uk.

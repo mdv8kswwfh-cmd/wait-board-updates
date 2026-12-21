@@ -1,0 +1,123 @@
+The Wait Board
+Copyright © 2026 William Snow. All rights reserved. (See LICENSE.)
+
+The Wait Board is an independent product. It is not affiliated with,
+endorsed by, or sponsored by The Walt Disney Company.
+
+This product includes the third-party software, fonts and data services
+listed below. The copyright holders and licences were checked on 13 December
+2026 against the files in the project and the upstream projects, as
+described under each item. Full licence texts are in
+THIRD-PARTY-LICENSES.txt, which should ship with this NOTICE.
+
+=====================================================================
+A. COMPONENTS BUNDLED INSIDE THE APP
+=====================================================================
+
+1. Capacitor — @capacitor/core and @capacitor/android, version 7.6.11
+   Licence:   MIT
+   Copyright: Copyright (c) 2017-present Drifty Co.
+   Source:    https://github.com/ionic-team/capacitor
+   Checked:   LICENSE file and "license": "MIT" field in
+              node_modules/@capacitor/core and /android (7.6.11).
+   Note:      @capacitor/core also ships cordova.js, a file "Licensed to
+              the Apache Software Foundation" under Apache License 2.0
+              (see item 4). Capacitor is used as the runtime that hosts the
+              web screens inside the Android app.
+
+2. Cinzel (font, headings) — latin and latin-ext subsets, as .woff2
+   Licence:   SIL Open Font License, Version 1.1
+   Copyright: Copyright 2020 The Cinzel Project Authors
+              (https://github.com/NDISCOVER/Cinzel)
+   Checked:   OFL-Cinzel.txt shipped with the fonts in app/www/fonts.
+   Note:      The fonts are used unmodified apart from the web-font
+              (.woff2) packaging and subsetting. They are not sold on their
+              own. No Reserved Font Name is claimed in the copy checked.
+
+3. Nunito (font, body text) — latin and latin-ext subsets, as .woff2
+   Licence:   SIL Open Font License, Version 1.1
+   Copyright: Copyright 2014 The Nunito Project Authors
+              (https://github.com/googlefonts/nunito)
+   Checked:   OFL-Nunito.txt shipped with the fonts in app/www/fonts.
+
+4. AndroidX and related Android libraries (Google / Android Open Source
+   Project) and Kotlin standard library (JetBrains)
+   Licence:   Apache License, Version 2.0
+   Copyright: Copyright The Android Open Source Project (AndroidX);
+              Copyright JetBrains s.r.o. and Kotlin Programming Language
+              contributors (Kotlin standard library, a transitive
+              dependency).
+   Versions:  androidx.appcompat 1.7.0, androidx.coordinatorlayout 1.2.0,
+              androidx.core:core-splashscreen 1.0.1 (all named in the
+              app's build.gradle), plus the AndroidX libraries that
+              Capacitor 7.6.11 pulls in: androidx.core 1.15.0,
+              androidx.activity 1.9.2, androidx.fragment 1.8.4 and
+              androidx.webkit 1.12.1 (plus their transitive AndroidX
+              dependencies, such as lifecycle and annotation).
+   Checked:   The <license> entry of each library's published .pom file
+              reads "The Apache Software License, Version 2.0" (Kotlin
+              stdlib: "The Apache License, Version 2.0").
+   Not shipped: JUnit, AndroidX Test and Espresso are test-only and are
+              not part of the released app.
+   Note:      The Apache-2.0 notice requirements are met by this NOTICE
+              and the licence text in THIRD-PARTY-LICENSES.txt. None of
+              these libraries has been modified by The Wait Board.
+
+5. NanoHTTPD (nanohttpd-core), version 2.3.1
+   Licence:   BSD 3-Clause "New" or "Revised" License
+   Copyright: Copyright (c) 2012-2013 by Paul S. Hawke,
+              2001, 2005-2013 by Jarno Elonen,
+              2010 by Konstantinos Togias.
+              All rights reserved.
+   Source:    https://github.com/NanoHttpd/nanohttpd
+   Checked:   The Maven parent POM (nanohttpd-project 2.3.1) lists "The BSD
+              3-Clause License"; the copyright line and licence text are
+              from the project's LICENSE.md on GitHub.
+   Used for:  The short-lived local web page that receives Photo Memories
+              from a phone on the same home Wi-Fi.
+   Note:      The name of the NanoHttpd organization and its contributors
+              is not used to endorse or promote this product.
+
+6. QR Code generator library (io.nayuki:qrcodegen), version 1.8.0
+   Licence:   MIT
+   Copyright: Copyright (c) Project Nayuki
+   Source:    https://www.nayuki.io/page/qr-code-generator-library
+              https://github.com/nayuki/QR-Code-generator
+   Checked:   The Maven POM lists "The MIT License" with developer
+              "Project Nayuki"; the project's README states
+              "Copyright © Project Nayuki. (MIT License)".
+   Used for:  Drawing the QR code that lets a phone send photos to the
+              tablet.
+
+=====================================================================
+B. THIRD-PARTY DATA SERVICES (NOT SOFTWARE SHIPPED IN THE APP)
+=====================================================================
+
+7. Wait-time data — ThemeParks.wiki
+   Powered by ThemeParks.wiki — https://www.themeparks.wiki
+   Primary source of live wait times and opening hours. Used through the
+   free public API (https://api.themeparks.wiki/v1) under the ThemeParks.wiki
+   "Terms & Acceptable Use" (https://www.themeparks.wiki/terms), which allow
+   commercial products that show the data to their own users, provided a
+   visible "Powered by ThemeParks.wiki" credit is shown. The data is not
+   resold or passed on as data. Wait times are estimates and may be wrong.
+
+8. Wait-time data (backup source) — Queue-Times.com
+   Powered by Queue-Times.com — https://queue-times.com/
+   Backup source of live wait times, and the origin of the bundled
+   land/area groupings used to organise rides. Queue Times' API page
+   (https://queue-times.com/pages/api) says access to the Real Time API is
+   free, provided the message "Powered by Queue-Times.com" links to
+   https://queue-times.com/ somewhere prominent in the app or service.
+   Queue-Times.com is © Queue Times Limited.
+
+=====================================================================
+C. TRADE MARKS
+=====================================================================
+
+Disney, and the names of Disney parks, resorts and rides, are trade marks of
+The Walt Disney Company or its affiliates. They are used only to identify
+the parks and rides whose wait times are shown. The Wait Board is not
+affiliated with, endorsed by, or sponsored by The Walt Disney Company.
+Android and the names of tablet makers are trade marks of their respective
+owners. The Wait Board is not affiliated with Google or any tablet maker.
