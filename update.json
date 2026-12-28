@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.5.6",
-  "apkUrl": "https://github.com/mdv8kswwfh-cmd/wait-board-updates/releases/download/v1.5.6/TheWaitBoard-1.5.6.apk",
-  "sha256": "da89eabdf14ad004194f4ad8271a1f280028f2bc559d317d980f5fa96f1062ff",
-  "notes": "Fixed photo QR code upload reliability: improved Wi-Fi LAN IPv4 detection (never falls back to an unusable 127.0.0.1 QR code), added automatic port fallback (8787–8795), fixed IPv4-mapped IPv6 and IPv6 ULA/link-local client checks, held a high-perf Wi-Fi lock during uploads, stopped Settings from auto-closing while the photo page is open, and rendered pure-black QR codes with a 4-module quiet zone."
+  "versionCode": 20,
+  "versionName": "1.5.7",
+  "apkUrl": "https://github.com/mdv8kswwfh-cmd/wait-board-updates/releases/download/v1.5.7/TheWaitBoard-1.5.7.apk",
+  "sha256": "8193a91969947e6674a496e514f105d197beb84a24765da846189bc507f7d1ec",
+  "notes": "Live wait times added for Universal Orlando (Universal Studios Florida, Islands of Adventure, Epic Universe and Volcano Bay) and Universal Studios Hollywood. New layout for the resort switcher. Fixed the update check offering the same version again after it was installed."
 }
