@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.5.7",
-  "apkUrl": "https://github.com/mdv8kswwfh-cmd/wait-board-updates/releases/download/v1.5.7/TheWaitBoard-1.5.7.apk",
-  "sha256": "8193a91969947e6674a496e514f105d197beb84a24765da846189bc507f7d1ec",
-  "notes": "Live wait times added for Universal Orlando (Universal Studios Florida, Islands of Adventure, Epic Universe and Volcano Bay) and Universal Studios Hollywood. New layout for the resort switcher. Fixed the update check offering the same version again after it was installed."
+  "versionCode": 21,
+  "versionName": "1.5.8",
+  "apkUrl": "https://github.com/mdv8kswwfh-cmd/wait-board-updates/releases/download/v1.5.8/TheWaitBoard-1.5.8.apk",
+  "sha256": "28224233acc6a48faa202edf835bafa54e0c0a963a862fc75f642eeed477949a",
+  "notes": "Aligned the resort bar with the box below and removed the extra inner border. Added 67 tailored ride icons across all 13 Disney and Universal parks. Updated credits and guides for Disney and Universal together. Added Home mode and automatic Trip mode with a day-one celebration screen, post-trip memories view, gift welcome message, per-child ride height checker, rides-done log and trip stats, holiday savings jar, packing checklist, birthday/anniversary dates, and local quieter/busier wait trends."
 }
